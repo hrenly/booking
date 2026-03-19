@@ -12,6 +12,8 @@
     "format:check": "prettier . --check"
   },
   "dependencies": {
+    "@fastify/swagger": "^9.7.0",
+    "@fastify/swagger-ui": "^5.2.5",
     "fastify": "^4.26.2",
     "pg": "^8.11.5",
     "pino": "^10.3.1"

@@ -1,15 +1,13 @@
 import { FastifyInstance } from 'fastify';
 import { ReserveBody } from '../types/reserve';
 import { reserveSeat } from '../services/reserveSeat';
-import { reserveBodySchema } from './schemas/reserve';
+import { reserveRouteSchema } from './schemas/reserve';
 
 export async function reserveRoute(app: FastifyInstance): Promise<void> {
   app.post<{ Body: ReserveBody }>(
     '/reserve',
     {
-      schema: {
-        body: reserveBodySchema,
-      },
+      schema: reserveRouteSchema,
     },
     async (request, reply) => {
       const { user_id, seat_id } = request.body;

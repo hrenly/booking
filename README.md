@@ -10,6 +10,7 @@ docker compose up --build
 ```
 
 API будет доступно по адресу `http://localhost:3000`.
+Swagger UI: `http://localhost:3000/docs`.
 
 ## Локальный запуск (без Docker)
 
